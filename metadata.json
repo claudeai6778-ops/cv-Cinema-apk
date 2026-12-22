@@ -1,0 +1,6 @@
+{
+  "name": "CineVault",
+  "description": "Stream and download full-length public domain and open cinema movies for offline viewing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
